@@ -1,0 +1,6 @@
+[submodule "coreruleset"]
+	path = coreruleset
+	url = git@github.com:coreruleset/coreruleset.git
+[submodule "conf/crs"]
+	path = conf/crs
+	url = git@github.com:coreruleset/coreruleset.git
