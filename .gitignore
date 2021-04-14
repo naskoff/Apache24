@@ -1,9 +1,2 @@
 !/logs/.gitkeep
 /logs/*
-
-!/conf/extra/vhosts/php.vhosts.conf
-/conf/extra/vhosts/*
-
-!/conf/ssl/dev.local+4.pem
-!/conf/ssl/dev.local+4-key.pem
-/conf/ssl/*
