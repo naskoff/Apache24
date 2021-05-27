@@ -1,2 +1,5 @@
 !/logs/.gitkeep
 /logs/*
+
+!/conf/ssl/.gitkeep
+/conf/ssl/*
