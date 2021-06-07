@@ -3,3 +3,6 @@
 
 !/conf/ssl/.gitkeep
 /conf/ssl/*
+
+!/conf/extra/vhosts/php_vhosts.conf
+/conf/extra/vhosts/*
