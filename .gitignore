@@ -1,5 +1,8 @@
 !/logs/.gitkeep
 /logs/*
 
+!/conf/ssl/extra/.gitkeep
+/conf/ssl/extra/*
+
 !/conf/extra/vhosts/php-vhost.conf
 /conf/extra/vhosts/*
